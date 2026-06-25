@@ -1,0 +1,3 @@
+name: research_rag
+version: 1.0
+description: RAG search over indexed scientific papers in Obsidian vault
